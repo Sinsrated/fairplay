@@ -1,20 +1,32 @@
 {
-  "currentVersion": "3.5",
+  "currentVersion": "3.5.1",
   "globalMaintenance": false,
   "globalMaintenanceMessage": "Kyogobe is back on air lets go.",
   "apkUrl": "https://pub-63f2d51feb2344728fd7669a980548c0.r2.dev/kyogobe.apk",
   "websiteUrl": "https://kyogobe.com/",
   "versions": [
      {
+      "version": "3.5.1",
+      "releaseDate": "2026-12-29",
+      "mandatory": true,
+      "releaseNotes": [
+        "Added: free stream daily" 
+      ],
+      "state": "LATEST",
+      "supported": true,
+      "maintenance": false,
+      "maintenanceMessage": ""
+    },
+     {
       "version": "3.5",
       "releaseDate": "2026-12-17",
-      "mandatory": true,
+      "mandatory": false,
       "releaseNotes": [
        "Fixed: scan to log in with another device",
         "Added: pay with other device",
         "Added: choice audio on player"
       ],
-      "state": "LATEST",
+      "state": "OLD",
       "supported": true,
       "maintenance": false,
       "maintenanceMessage": ""
